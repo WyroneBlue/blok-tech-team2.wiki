@@ -86,7 +86,7 @@ module.exports = {
 };
 ```
 
-### Sass
+## Sass
 Voor dit project wordt sass gebruikt op een gestructureerde manier. Alle sass bestanden zijn te vinden in resources/sass.
 Dit houdt in dat er voor elke pagina een nieuw scss bestand gemaakt moet worden met **'_pagina.scss'.** Niet het laagstreepje vergeten.
 Als er iets is dat op meerdere pagina's gebruikt moet worden kan dat in de _global.scss. Na het maken van je nieuwe _pagina.scss moet je niet vergeten deze toe te voegen onder // Pages in app.scss. Dit kan zonder de extentienaam. Zie het voorbeeld hieronder.
@@ -103,7 +103,7 @@ Wanneer je de sass aan het schrijven bent, moet `npm run sass` runnen, zodat de 
 
 
 
-### Extra Tools
+## Extra Tools
 
 **Functions.js**
 
