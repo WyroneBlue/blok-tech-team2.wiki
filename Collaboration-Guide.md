@@ -105,7 +105,7 @@ Wanneer je de sass aan het schrijven bent, moet `npm run sass` runnen, zodat de 
 
 ## Extra Tools
 
-**Functions.js**
+###Functions.js
 
 Als je een functie maakt die niet pagina speciek is, kan je deze plaatsen in de utils/Functions.js en dan includen in de controller. Zie het voorbeeld hieronder:
 
@@ -134,7 +134,7 @@ res.status(200).render('restaurants/show', {
 });
 ```
 
-**HBS Helpers**
+### HBS Helpers
 
 Als je een hbs functie hebt kan je deze plaatsen in de config/hbs-helpers.js
 Deze werkt hetzelfde als de Functions.js
