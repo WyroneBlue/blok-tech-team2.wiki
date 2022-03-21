@@ -1,5 +1,8 @@
 # Rules
 
+## Git
+Voor elke nieuwe feature moet er een branch aangemaakt worden met de naam 'feat/<featurenaam>'
+
 ## MVC
 Deze applicatie maakt gebruik van een MVC structuur dat houdt een aantal dingen in.
 
@@ -105,7 +108,7 @@ Wanneer je de sass aan het schrijven bent, moet `npm run sass` runnen, zodat de 
 
 ## Extra Tools
 
-###Functions.js
+### Functions.js
 
 Als je een functie maakt die niet pagina speciek is, kan je deze plaatsen in de utils/Functions.js en dan includen in de controller. Zie het voorbeeld hieronder:
 
