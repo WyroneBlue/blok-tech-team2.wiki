@@ -1,7 +1,7 @@
 # Rules
 
 ## Git
-Voor elke nieuwe feature moet er een branch aangemaakt worden met de naam 'feat/<featurenaam>'
+Voor elke nieuwe feature moet er een branch aangemaakt worden met de naam 'feat/{featurenaam}'
 
 ## MVC
 Deze applicatie maakt gebruik van een MVC structuur dat houdt een aantal dingen in.
