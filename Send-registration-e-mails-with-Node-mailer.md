@@ -1,2 +1,2 @@
-# Onderzocht door: [Danique](https://github.com/daniquemois)
+Onderzocht door: [Danique](https://github.com/daniquemois)
 
