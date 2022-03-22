@@ -1,2 +1,2 @@
-# Onderzocht door: [Claudio](https://github.com/claudiobak)
+Onderzocht door: [Claudio](https://github.com/claudiobak)
 
