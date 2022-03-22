@@ -4,7 +4,7 @@
 Voor elke nieuwe feature moet er een branch aangemaakt worden met de naam 'feat/{featurenaam}'
 
 ## MVC
-Deze applicatie maakt gebruik van een MVC structuur dat houdt een aantal dingen in:
+Deze applicatie maakt gebruik van een MVC structuur Wat dat inhoudt is terug te lezen in de [MVC sectie](https://github.com/WyroneBlue/blok-tech-team2/wiki/MVC):
 
 ### Models
 In de models folder komen alle Mongoose Models te staan.
