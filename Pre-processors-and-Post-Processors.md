@@ -61,15 +61,15 @@ section {
   article { 
     padding: 2em;
 
-     div{
-       margin: 1em;
+    div{
+      margin: 1em;
 
-       p{
-         font-family: 'Poppins', sans-serif;
-         color: #fff;
-         font-size: 1em;
-       }
-     }
+      p{
+        font-family: 'Poppins', sans-serif;
+        color: #fff;
+        font-size: 1em;
+      }
+    }
   }
 }
 ```
