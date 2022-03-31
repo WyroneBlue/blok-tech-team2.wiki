@@ -28,8 +28,7 @@ Developers gebruiken pre and postprocessors omdat het het makkelijke maakt om re
 Wij hebben er voor gekozen om SASS/SCSS te gebruiken voor dit project. De reden dat we SASS/SCSS gebruiken i.p.v. andere preprocessors is dat SASS/SCSS veruit de meest populaire preprocessors is. Ook wordt de github page van SASS/SCSS regelmatig geupdate, waaruit we kunnen concluderen dat SASS/SCSS het langste gesupport blijft worden.
 
 ## Syntax
-Nesting:
-Uitleg nesting
+### Nesting:
 SASS/SCSS laat de gebruiker toe om CSS selectors te nesten zodat de gebruiker niet onnodig lange CSS selector titels hoeft te typen. 
 
 Dus stel je schrijft in regular CSS:
@@ -76,8 +75,7 @@ section {
 }
 ```
 
-Mixins
-Uitleg mixins
+### Mixins
 Mixins maken het mogelijk om gemakkelijk meerdere CSS regels samen te voegen 
 `code`
 
