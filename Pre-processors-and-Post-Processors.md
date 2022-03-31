@@ -164,8 +164,8 @@ nav ul
 
 `code`
 
-Selectors
-Uitleg selectors
+### Import
+Uitleg over @import, be aware sass gaat aankomende jaren import functie verwijderen omdat @use deze heeft vervangen.
 `code`
 
 ## How do I run CSS preprocessors & postprocessors
