@@ -106,7 +106,7 @@ list-style: none;
 }
 
 nav ul li {
-display: inline-block
+display: inline-block;
 margin-left: -2px;
 margin-right: 2em;
 }
