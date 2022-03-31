@@ -74,6 +74,71 @@ section {
 
 ### Mixins
 Mixins maken het mogelijk om gemakkelijk meerdere CSS regels samen te voegen 
+
+```css
+nav ul {
+margin: 0;
+padding: 0; 
+list-style: none;
+}
+
+nav ul li {
+display: inline-block
+margin-left: -2px;
+margin-right: 2em;
+}
+```
+Dan schrijf je in SCSS
+
+```css
+@mixin reset-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@mixin horizontal-list {
+  @include reset-list;
+
+  li {
+    display: inline-block;
+    margin: {
+      left: -2px;
+      right: 2em;
+    }
+  }
+}
+
+nav ul {
+  @include horizontal-list;
+}
+```
+
+Of in SASS
+
+```css
+@mixin reset-list
+  margin: 0
+  padding: 0
+  list-style: none
+
+
+@mixin horizontal-list
+  @include reset-list
+
+  li
+    display: inline-block
+    margin:
+      left: -2px
+      right: 2em
+
+
+
+
+nav ul
+  @include horizontal-list
+```
+
 `code`
 
 Selectors
