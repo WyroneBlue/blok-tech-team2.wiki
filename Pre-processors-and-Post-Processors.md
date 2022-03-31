@@ -34,9 +34,9 @@ SASS/SCSS laat de gebruiker toe om CSS selectors te nesten zodat de gebruiker ni
 
 Dus stel je schrijft in regular CSS:
 
-```
+```css
 section {
-  background-color: #EEEE;
+  background-color: #000000;
 }
 
 section article {
@@ -56,9 +56,9 @@ section article div p {
 
 Dan schrijf je in SCSS:
 
-```
+```css
 section {
-  background-color: #EEEE;
+  background-color: #000000;
 
   article { 
     padding: 2em;
