@@ -32,16 +32,15 @@ Nesting:
 Uitleg nesting
 SASS/SCSS laat de gebruiker toe om CSS selectors te nesten zodat de gebruiker niet onnodig lange CSS selector titels hoeft te typen. Dus in plaats van bijvoorbeeld:
 
-`section article div p {
+`section article div p {`
 
-font-size: 1em;
+`font-size: 1em;`
 
-color: #fff;
+`color: #fff;`
 
-font-family: 'Poppins', sans-serif;
+`font-family: 'Poppins', sans-serif;`
 
-}
-`
+`}`
 
 Mixins
 Uitleg mixins
