@@ -25,7 +25,7 @@ Developers gebruiken pre and postprocessors omdat het het makkelijke maakt om re
 
 ## SASS/SCSS 
 
->Wij hebben er voor gekozen om SASS/SCSS te gebruiken voor dit project. De reden dat we SASS/SCSS gebruiken i.p.v. andere preprocessors is dat SASS/SCSS >veruit de meest populaire preprocessors is. Ook wordt de github page van SASS/SCSS regelmatig geupdate, waaruit we kunnen concluderen dat SASS/SCSS het >langste gesupport blijft worden.
+Wij hebben er voor gekozen om SASS/SCSS te gebruiken voor dit project. De reden dat we SASS/SCSS gebruiken i.p.v. andere preprocessors is dat SASS/SCSS veruit de meest populaire preprocessors is. Ook wordt de github page van SASS/SCSS regelmatig geupdate, waaruit we kunnen concluderen dat SASS/SCSS het langste gesupport blijft worden.
 
 ## Syntax
 Nesting:
