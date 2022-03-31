@@ -95,8 +95,9 @@ section
 ```
 
 ### Mixins
-Mixins maken het mogelijk om gemakkelijk meerdere CSS regels samen te voegen 
+Mixins maken het mogelijk om gemakkelijk meerdere CSS regels samen te voegen.
 
+Dus stel je schrijft in regular CSS:
 ```css
 nav ul {
 margin: 0;
