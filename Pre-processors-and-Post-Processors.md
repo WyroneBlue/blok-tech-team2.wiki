@@ -30,7 +30,9 @@ Wij hebben er voor gekozen om SASS/SCSS te gebruiken voor dit project. De reden 
 ## Syntax
 Nesting:
 Uitleg nesting
-SASS/SCSS laat de gebruiker toe om CSS selectors te nesten zodat de gebruiker niet onnodig lange CSS selector titels hoeft te typen. Dus in plaats van bijvoorbeeld:
+SASS/SCSS laat de gebruiker toe om CSS selectors te nesten zodat de gebruiker niet onnodig lange CSS selector titels hoeft te typen. 
+
+Dus stel je schrijft in regular CSS:
 
 ```
 section {
@@ -52,7 +54,7 @@ section article div p {
 }
 ```
 
-Schrijf je in SCSS:
+Dan schrijf je in SCSS:
 
 ```
 section {
