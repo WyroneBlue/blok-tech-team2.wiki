@@ -50,6 +50,7 @@ section article div p {
 }
 ```
 
+
 Dan schrijf je in SCSS:
 
 ```css
@@ -71,6 +72,7 @@ section {
   }
 }
 ```
+
 
 Of in SASS:
 
@@ -111,7 +113,9 @@ margin-left: -2px;
 margin-right: 2em;
 }
 ```
-Dan schrijf je in SCSS
+
+
+Dan schrijf je in SCSS:
 
 ```css
 @mixin reset-list {
@@ -137,7 +141,8 @@ nav ul {
 }
 ```
 
-Of in SASS
+
+Of in SASS:
 
 ```css
 @mixin reset-list
