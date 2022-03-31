@@ -33,14 +33,22 @@ Uitleg nesting
 SASS/SCSS laat de gebruiker toe om CSS selectors te nesten zodat de gebruiker niet onnodig lange CSS selector titels hoeft te typen. Dus in plaats van bijvoorbeeld:
 
 ```
+section {
+  background-color: #EEEE;
+}
+
+section article {
+  padding: 1em;
+}
+
+section article div {
+  margin: 1em;
+}
+
 section article div p {
-
-font-size: 1em;
-
-color: #fff;
-
-font-family: 'Poppins', sans-serif;
-
+  font-size: 1em;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
 }
 ```
 
@@ -48,21 +56,21 @@ Schrijf je in SCSS:
 
 ```
 section {
-   background-color: #fff;
+  background-color: #EEEE;
 
-   article { 
-      padding: 2em;
+  article { 
+    padding: 2em;
 
-      div{
-        margin: 1em;
+     div{
+       margin: 1em;
 
-        p{
-           font-family: 'Poppins', sans-serif;
-           color: #fff;
-           font-size: 1em;
-        }
-      }
-   }
+       p{
+         font-family: 'Poppins', sans-serif;
+         color: #fff;
+         font-size: 1em;
+       }
+     }
+  }
 }
 ```
 
