@@ -44,6 +44,28 @@ font-family: 'Poppins', sans-serif;
 }
 ```
 
+Schrijf je in SCSS:
+
+```
+section {
+   background-color: #fff;
+
+   article { 
+      padding: 2em;
+
+      div{
+        margin: 1em;
+
+        p{
+           font-family: 'Poppins', sans-serif;
+           color: #fff;
+           font-size: 1em;
+        }
+      }
+   }
+}
+```
+
 Mixins
 Uitleg mixins
 Mixins maken het mogelijk om gemakkelijk meerdere CSS regels samen te voegen 
