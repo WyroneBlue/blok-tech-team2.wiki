@@ -72,6 +72,28 @@ section {
 }
 ```
 
+Of in SASS:
+
+```css
+section 
+  background-color: #000000
+
+  article 
+    padding: 2em
+
+    div
+      margin: 1em
+
+      p
+        font-family: 'Poppins', sans-serif
+        color: #fff
+        font-size: 1em
+      
+    
+  
+
+```
+
 ### Mixins
 Mixins maken het mogelijk om gemakkelijk meerdere CSS regels samen te voegen 
 
