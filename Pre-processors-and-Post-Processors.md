@@ -193,7 +193,7 @@ npm install
 ```
 Installeer vervolgens SASS/SCSS met het volgende command:
 ```
-npm install dart-sass
+npm install -g sass
 ```
 Vervolgens voeg je het volgende toe in de script sectie in de package.json file :
 ```
