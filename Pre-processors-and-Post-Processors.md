@@ -186,15 +186,15 @@ Een voorbeeld van de indeling van een bestand waarin alle losse SCSS bestanden i
 ### Script in node.js
 Je kan SASS/SCSS runnen via node. Dit doe je door eerst Node te installeren in je project.
 Type dan het volgende in de commandline/terminal:
-```bash
+```shell
 npm install
 ```
 Installeer vervolgens SASS/SCSS met het volgende command:
-```bash
+```shell
 npm install -g sass
 ```
 Vervolgens voeg je het volgende toe in de script sectie in de package.json file :
-```bash
+```shell
  "scripts": {
     "start": "node server.js",
     "sass": "node-sass --watch resources/sass/app.scss -o public/css --output-style compressed"
