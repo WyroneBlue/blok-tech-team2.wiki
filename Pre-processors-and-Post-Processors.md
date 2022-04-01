@@ -1,6 +1,5 @@
 Onderzocht door: [Claudio](https://github.com/claudiobak)
 
-# Pre processors & Post Processors
 ## What are CSS preproccers & postprocessors
 
 Developers gebruiken pre and postprocessors omdat het het makkelijke maakt om repetitive tasks te automatiseren, daarnaast vermindert het errors en kun je herbruikbare code snippets schrijven. Elke CSS preprocessor heeft een zijn eigen syntax die gecompiled wordt tot regular CSS zodat de browser het kan renderen aan de clientside.
