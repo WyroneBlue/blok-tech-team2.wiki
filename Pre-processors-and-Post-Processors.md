@@ -182,9 +182,7 @@ Vaak maakt de developer een global.scss aan waarin alle losse SCSS files worden 
 @import 'homepage';
 @import 'register';
 @import 'login';
-
 ```
-`code`
 
 ## How do I run CSS preprocessors & postprocessors
 
