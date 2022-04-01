@@ -171,6 +171,18 @@ nav ul
 
 ### Import
 Uitleg over @import, be aware sass gaat aankomende jaren import functie verwijderen omdat @use deze heeft vervangen.
+Doormiddel van de @import feature kan de developer de CSS opdelen in meerdere bestanden. Dit maakt de CSS een stuk overzichtelijker omdat je direct weet bij welke file je moet zijn om de styling van een bepaalde pagina of component aan te passen.
+Vaak maakt de developer een global.scss aan waarin alle losse SCSS files worden geïmporteerd doormiddel van de @import feature.
+````css`
+@import 'variables';
+@import 'utility classes';
+@import 'partials'
+
+@import 'homepage';
+@import 'register';
+@import 'login';
+
+```
 `code`
 
 ## How do I run CSS preprocessors & postprocessors
