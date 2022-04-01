@@ -13,7 +13,7 @@ In de models folder komen alle Mongoose Models te staan.
 Er is ook een index.js. Daar moet elke model in geinclude worden, zodat we geen models uit verschillende files hoeven te includen, maar alle models kunnen includen vanaf de models/index zie het voorbeeld hieronder:
 
 Model
-```
+```js
 const User = require('./User');
 const Restaurant = require('./Restaurant');
 const Review = require('./Review');
@@ -29,7 +29,7 @@ module.exports = {
 ```
 
 In een controller
-```
+```js
 const { User, Restaurant, Review } = require('../models');
 ```
 
@@ -55,7 +55,7 @@ Voor elke functionaliteit moet er een route bestand aangemaakt worden in de rout
 Elke get of post route verwijst naar een passende controller, die geïncluded moet worden vanuit de controllers folder, met de functies voor deze route.
 
 Voorbeeld:
-```
+```js
 const express = require('express');
 const router = express.Router();
 const {name}Controller = require("../controllers/{home}");
@@ -73,7 +73,7 @@ De functionaliteiten van het registersysteem kunnen wel samen in een authorizati
 
 Verder moet je niet vergeten de functionaliteiten toe te voegen in de module.exports, zodat deze gebruikt kunnen worden bij je routes. Zie het voorbeeld hieronder
 
-```
+```js
 const index = (req, res) => {
 	const page = {
 		title: "Home"
@@ -94,7 +94,7 @@ Voor dit project wordt sass gebruikt op een gestructureerde manier. Alle sass be
 Dit houdt in dat er voor elke pagina een nieuw scss bestand gemaakt moet worden met **'_pagina.scss'.** Niet het laagstreepje vergeten.
 Als er iets is dat op meerdere pagina's gebruikt moet worden kan dat in de _global.scss. Na het maken van je nieuwe _pagina.scss moet je niet vergeten deze toe te voegen onder // Pages in app.scss. Dit kan zonder de extentienaam. Zie het voorbeeld hieronder.
 
-```
+```js
 // Pages
 @import 'restaurants';
 @import 'pagina'
@@ -113,7 +113,7 @@ Wanneer je de sass aan het schrijven bent, moet `npm run sass` runnen, zodat de 
 Als je een functie maakt die niet pagina speciek is, kan je deze plaatsen in de utils/Functions.js en dan includen in de controller. Zie het voorbeeld hieronder:
 
 Functions.js
-```
+```js
 const exampleFunction = (param1, param2) => {
     console.log(param1);
     console.log(param2)
@@ -126,7 +126,7 @@ module.exports = {
 ```
 
 In de controller
-```
+```js
 const { exampleFunction } = require('../utils/Functions');
 
 const avg = exampleFunction(param1, 'param2');
