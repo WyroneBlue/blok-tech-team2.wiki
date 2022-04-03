@@ -17,5 +17,5 @@ Uiteindelijk waren we er unaniem over eens om verder te gaan met Ymaro's idee. H
 
 <section>
 <h1>Concept</h1>
-Het concept. Je kan dus swipen met restaurants bij jou in de buurt. Als je gematched bent met een restaurant kan je daaronder zien wie hier ook heen willen. Het mooie hieraan is dat je ook andere mensen kan ontmoeten en mee kan chatten om samen met hun naar dat restaurant te gaan! 
+Het concept. Je kan dus swipen met restaurants bij jou in de buurt. Als je gematched bent met een restaurant kan je daaronder zien wie hier ook heen willen. Het mooie hieraan is dat je ook andere mensen kan ontmoeten en mee kan chatten om samen met hun naar dat restaurant te gaan! Ook hebben we nog een extra functie dan je ook zelf restaurants kan toevoegen aan je profiel. 
 </section>
