@@ -108,3 +108,8 @@ const saveUser = async (req, res) => {
 }
 ```
 </section>
+<section>
+<h1>Spambot</h1>
+<img src="https://i.postimg.cc/VL9FHBqR/image.png" width="30%">
+<p>Hotmail werd niet blij toen ik wel 2(!!!) mailtjes had gestuurd via deze manier. Na een beetje rond te kijken op google kwam ik erachter dat gmail wél werkt, als je de privacy settings aanpast. Dus als het goed is werkt hij nog. Ik kan hem ook omzetten naar de testomgeving, maar dat is toch echt wel veel minder cool dan dit.</p>
+</section>
