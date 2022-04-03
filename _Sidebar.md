@@ -8,8 +8,6 @@
 * [💡Ideas & Concept](https://github.com/WyroneBlue/blok-tech-team2/wiki/Ideas-&-concept)
 * [❗️Requirements](https://github.com/WyroneBlue/blok-tech-team2/wiki/Requirements)
 * [📱Interface](https://github.com/WyroneBlue/blok-tech-team2/wiki/Interface)
-* [⛓Wireflow](https://github.com/WyroneBlue/blok-tech-team2/wiki/Wireflow)
-* [📝Design & Styling](https://github.com/WyroneBlue/blok-tech-team2/wiki/Design)
 
 ## Topics
 * [🐨Claudio - Pre & Post-processors ](https://github.com/WyroneBlue/blok-tech-team2/wiki/Pre-processors-and-Post-Processors)
