@@ -50,7 +50,9 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 
 
 ## Jesse
-
+<ul>
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/88a59190fb7e888e4c2fc066af6c34fdfe3d1630">Favorites feature</a></li>
+<p>Deze commit heb im mijn feature toegevoegd aan het project</p>
 
 
 ## Rick
