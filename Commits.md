@@ -70,7 +70,7 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/37/commits/d4258f6cb9bf62fc830c34c486959f6ebeee109e">Commit: organized sass variables</a></li>
 <p>Voor deze commit had ik alle variabelen die ik zelf in _home.scss en _likes.scss naam had gegeven gelijk gemaakt met, en gestopt in de partial _variables.scss die we al hadden. </p>
 
-<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/54/commits/b972314bbdb379899cf47cd4e60e7e5aa56dae69">likes.js, like.js, images</a></li>
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/54/commits/b972314bbdb379899cf47cd4e60e7e5aa56dae69">Commit: likes.js, like.js, images</a></li>
 <p>Hierbij heb ik mij laten helpen met de server-side js voor het liken van restaurants en heb ik afbeeldingen toegevogd voor wat restaurants. Hiernaast heb ik de database aangevuld met de nodige informatie van deze nieuwe restaurants</p>
 </ul>
 
