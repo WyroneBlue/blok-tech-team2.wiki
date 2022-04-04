@@ -57,8 +57,22 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 </ul>
 
 ## Rick
+<ul>
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/23/commits/f40dccb60e49f69593fda28429729ada163b6092">Commit: Styled matching cards</a></li>
+<p>Bij deze commit heb ik de .hbs structuur geschreven voor de matching pagina en dit gestijld. Ook heb ik met hulp controllers/home.js geschreven.</p>
 
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/31/commits/0d54bee3500e781132353c0e458bc5433db8cb0d">Commit: likes.hbs, likes.scss and nav likes works</a></li>
+<p>Hier heb ik de .hbs structuur geschreven voor de likes pagina en vervolgens gestijld. Ook heb ik de stijl van de matching pagina nog een beetje getweakt.</p>
 
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/36/commits/a8555da72df1cca040560f5c8b133db77cc180f5">Commit: added model, changed hbs</a></li>
+<p>Hier heb ik de .hbs structuur veranderd naar code met werkende expressions, eerst was het bijv. bij likes.hbs gewoon dummy code. Ook heb ik met hulp een model geschreven voor een restaurant 'like'.</p>
+
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/37/commits/d4258f6cb9bf62fc830c34c486959f6ebeee109e">Commit: organized sass variables</a></li>
+<p>Voor deze commit had ik alle variabelen die ik zelf in _home.scss en _likes.scss naam had gegeven gelijk gemaakt met, en gestopt in de partial _variables.scss die we al hadden. </p>
+
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/54/commits/b972314bbdb379899cf47cd4e60e7e5aa56dae69">likes.js, like.js, images</a></li>
+<p>Hierbij heb ik mij laten helpen met de server-side js voor het liken van restaurants en heb ik afbeeldingen toegevogd voor wat restaurants. Hiernaast heb ik de database aangevuld met de nodige informatie van deze nieuwe restaurants</p>
+</ul>
 
 ## Ymaro
 <ul>
