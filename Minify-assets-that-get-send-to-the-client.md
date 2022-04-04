@@ -22,3 +22,5 @@ Wij hebben geen 'cssnano' gebruikt, maar wel 'Sass'. Wij gebruiken dus 'Sass' om
 ```css
 .discover h1{font-size:1.4em;position:relative;top:1em;left:.5em;letter-spacing:.07em}
 ```
+
+Ter optimalisatie van de bestandsgrootte en snelheid van het uitlezen is bij de output hierboven de witruimte weggehaald.
