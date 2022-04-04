@@ -61,6 +61,22 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <ul>
     <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/147da2288605ef10f8e15a0c2dbe3f0c80e59b00">MVC Structure</a></li>
     <p>Deze commit is de founcation van onze app. Hier is de mvc structuur toegepast</p>
+
+    <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/3e4efc0bcab68f14582fb01729166ae10259f080">Review controller</a></li>
+    <p>Deze commit is bevat alle functionaliteiten die te maken hebben met de reviews, zoals: de review overzicht pagina, het review formulier, het 
+    opslaan van een review en het editen van een review.</p>
+
+    <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/4b864119bd4eb885a28162488831019f48cdb640">Restaurant controller</a></li>
+    <p>Deze commit bevat de restaurant detailpagina functionaliteiten, zoals het ophalen van 1 restaurant samen met de gemiddelde rating.</p>
+
+    <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/67165e7911058a84e4ec44fa9b9ce62294894c8c">Socket.io client setup</a></li>
+    <p>Deze commit bevat de setup voor het gebruik van socket.io op de client side. Dit is nodig om met de server te communiceren.</p>
+
+    <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/467aced795dd38a319e1695277659babd9812cbf">Socket.io server setup</a></li>
+    <p>Deze commit bevat de setup voor het gebruik van socket.io op de server side. Dit is nodig om met de client te communiceren.</p>
+
+    <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/5ff041715ede3ba9f51570e053fcf1a0dee446ca">Message controller</a></li>
+    <p>Deze commit bevat de restaurant detailpagina functionaliteiten, zoals het ophalen van 1 restaurant samen met de gemiddelde rating.</p>
 </ul>
 
 
