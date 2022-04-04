@@ -22,8 +22,9 @@ Nested Sass syntax:
 ```
 
 **Output:**
+
+Ter optimalisatie van de bestandsgrootte en snelheid van het uitlezen is bij de output hierboven de witruimte weggehaald.
+
 ```css
 .discover h1{font-size:1.4em;position:relative;top:1em;left:.5em;letter-spacing:.07em}
 ```
-
-Ter optimalisatie van de bestandsgrootte en snelheid van het uitlezen is bij de output hierboven de witruimte weggehaald.
