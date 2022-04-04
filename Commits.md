@@ -31,6 +31,8 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/63">Pull request #63</a></li>
 <p>Nodemailer had een kleine bug, want hotmail dacht dat ik een spambot was. Dit probleem is opgelost, doordat ik het met gmail gedaan heb en de privacy settings heb aangepast.</p>
 
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/64">Pull request #64</a></li>
+<p>Toch later besloten om wel de css van de overige pagina's af te maken, zodat we goede feedback tijdens de lessen konden ontvangen en sneller de app af konden maken.</p>
 
 
 
