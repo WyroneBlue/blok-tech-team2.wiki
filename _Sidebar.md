@@ -10,7 +10,7 @@
 * [📱Interface](https://github.com/WyroneBlue/blok-tech-team2/wiki/Interface)
 
 ## Deployment
-* [Deployment](https://github.com/WyroneBlue/blok-tech-team2/wiki/Deployment)
+* [Heroku](https://github.com/WyroneBlue/blok-tech-team2/wiki/Deployment)
 
 ## Topics
 * [🐨Claudio - Pre & Post-processors ](https://github.com/WyroneBlue/blok-tech-team2/wiki/Pre-processors-and-Post-Processors)
