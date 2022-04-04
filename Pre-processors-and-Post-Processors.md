@@ -200,6 +200,6 @@ Vervolgens voeg je het volgende toe in de script sectie in de package.json file 
     "sass": "node-sass --watch resources/sass/app.scss -o public/css --output-style compressed"
   },
 ```
-### Gulp
+Ook kan je zoals hierboven " --output-style compressed" erachter zetten. Dit zorgt ervoor dat de output van de SASS/SCSS gecompressed wordt waardoor de bestandsgrote kleiner is wat kan bijdragen aan snellere laad tijden voor je webapplicatie.
 
 
