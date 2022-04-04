@@ -58,6 +58,9 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 
 
 ## Ymaro
-
+<ul>
+    <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/147da2288605ef10f8e15a0c2dbe3f0c80e59b00">MVC Structure</a></li>
+    <p>Deze commit is de founcation van onze app. Hier is de mvc structuur toegepast</p>
+</ul>
 
 
