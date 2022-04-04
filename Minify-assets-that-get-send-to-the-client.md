@@ -7,6 +7,9 @@ Wij hebben geen 'cssnano' gebruikt, maar wel 'Sass'. Wij gebruiken dus 'Sass' om
 ## Voorbeeld
 
 **Input:**
+
+Nested Sass syntax:
+
 ```sass
 .discover {
   h1 {
