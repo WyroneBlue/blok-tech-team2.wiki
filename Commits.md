@@ -21,6 +21,13 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/51">Pull request #51</a></li>
 <p>Ik begon hier met de scss van de profielpagina. Op deze manier kon ik namelijk verder met mijn eigen feature, het inloggen, uitloggen en wijzigen van je account. De styling van de pagina heb ik niet helemaal gedaan omdat dit ook deels een feature is van Jesse(favorieten op je account zetten). Ik heb mij dus vooral gefocust op de scss die ik nog heb om het account te wijzigen.</p>
 
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/55">Pull request #55</a></li>
+<p>De readme was nog leeg, dus dit was eigenlijk alleen mijn readme van A1 toevoegen en de content aanpassen zodat het over deze repository gaat. De verdere update van de readme komt later.</p>
+
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/62">Pull request #62</a></li>
+<p>Ik heb besloten toch de styling van de account pagina verder af te maken, omdat het er nog wel heel leeg uitzag. Ook heb ik de rest van mijn groepje geholpen door de liked pagina te stijlen.</p>
+
+
 
 
 ## Jesse
