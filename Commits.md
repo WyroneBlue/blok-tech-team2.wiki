@@ -55,6 +55,7 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <p>Deze commit heb im mijn feature toegevoegd aan het project</p>
 
 </ul>
+
 ## Rick
 
 
