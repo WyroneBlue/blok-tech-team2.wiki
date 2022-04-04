@@ -28,6 +28,10 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <p>Ik heb besloten toch de styling van de account pagina verder af te maken, omdat het er nog wel heel leeg uitzag. Ook heb ik de rest van mijn groepje geholpen door de liked pagina te stijlen.</p>
 
 
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/63">Pull request #63</a></li>
+<p>Nodemailer had een kleine bug, want hotmail dacht dat ik een spambot was. Dit probleem is opgelost, doordat ik het met gmail gedaan heb en de privacy settings heb aangepast.</p>
+
+
 
 
 ## Jesse
