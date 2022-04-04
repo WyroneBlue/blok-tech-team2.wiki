@@ -19,7 +19,7 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <p>Ik had voor mijn eigen onderzoek node mailer gekozen. Ik vond dit goed passen bij mijn feature. Al mijn onderzoek staat ook in deze wiki. Deze commit had ik dan ook gedaan, omdat node mailer toen nog werkte.</p>
 
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/51">Pull request #51</a></li>
-<p>Ik begon hier met de scss van de profielpagina. Op deze manier kon ik namelijk verder met mijn eigen feature, het inloggen, uitloggen en wijzigen van je account. De styling van de pagina heb ik niet helemaal gedaan omdat dit ook deels een feature is van Jesse(favorieten op je account zetten). Ik heb mij dus vooral gefocust op de scss die ik nog heb om het account te wijzigen.</p>
+<p>Hier heb ik mijn login feature werkend gekregen. Dit is dus het inloggen, het wijzigen van je account, uitloggen en je account verwijderen.</p>
 
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/55">Pull request #55</a></li>
 <p>De readme was nog leeg, dus dit was eigenlijk alleen mijn readme van A1 toevoegen en de content aanpassen zodat het over deze repository gaat. De verdere update van de readme komt later.</p>
