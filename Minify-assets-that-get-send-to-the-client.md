@@ -20,5 +20,5 @@ Wij hebben geen 'cssnano' gebruikt, maar wel 'Sass'. Wij gebruiken dus 'Sass' om
 
 **Output:**
 ```css
-discover h1{font-size:1.4em;position:relative;top:1em;left:.5em;letter-spacing:.07em}
+.discover h1{font-size:1.4em;position:relative;top:1em;left:.5em;letter-spacing:.07em}
 ```
