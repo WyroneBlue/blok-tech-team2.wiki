@@ -61,8 +61,10 @@ io.on('connection', socket => {
 ```
 
 ### Bericht versturen
-Als de submitForm functie wordt uitgevoerd, wordt de emit "new-msg-sent" uitgevoerd met de value van de chatname en het bericht.
+Als de submitForm functie wordt uitgevoerd, wordt de emit "new-msg-sent" uitgevoerd met de value van de chatname en het bericht. En daarna wordt het bericht wat jij hebt verstuurd aan de rechterkant toegevoegd onder aan de lijst.
+
 **Frontend**
+Het bericht wordt verstuurd en emitted.
 ```js
 const submitForm = async(e) => {
     e.preventDefault();
@@ -80,6 +82,7 @@ const submitForm = async(e) => {
 ```
 
 **Backend**
+Het bericht wordt ontvangen en doorgestuurd naar de chatroom.
 ```js
 io.on('connection', socket => {
     socket.on('join-chat', (name) => {
@@ -94,6 +97,7 @@ io.on('connection', socket => {
 ``` 
 
 ### Bericht ontvangen
+Nadat het bericht verstuurd is word er gelistned naar de "new-msg" event, zodat deze de message kan toevoegen aan de chat container.
 **Frontend**
 ```js
 socket.on('new-msg', message => {
