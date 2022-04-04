@@ -9,7 +9,7 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <p>Bij deze commit heb ik de error pagina toegevoegd zodat als de user op een url komt die niet gebruikt wordt hij/zij doorverwezen wordt naar een "not found" page met een button die terug gaat naar de login page.</p>
 
 
-<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/60">Pull request #60</a></li>
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/60/commits/cd45e1d8439753bb6a5c8adb8bf5447c18dc6624">Pull request #60</a></li>
 <p>Ik heb bij deze commit de progressive enhancement toegevoegd aan de forms zodat als niet alle velden zijn ingevuld de user een error message te zien krijgt waarin staat dat hij/zij alle required fields in moet vullen.</p>
 
 
