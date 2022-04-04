@@ -28,3 +28,6 @@ Ter optimalisatie van de bestandsgrootte en snelheid van het uitlezen is bij de 
 ```css
 .discover h1{font-size:1.4em;position:relative;top:1em;left:.5em;letter-spacing:.07em}
 ```
+
+## Bronnen
+[1]https://cssnano.co/docs/introduction/
