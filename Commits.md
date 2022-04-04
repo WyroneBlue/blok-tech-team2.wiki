@@ -2,7 +2,7 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 
 ## Claudio
 <ul>
-<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/21">Pull request #21</a></li>
+<li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/21/commits/14205374b2c052054dc7781695ce571037418cef">Pull request #21</a></li>
 <p>Dit is een van de eerste commits die ik gedaan heb. Met deze commit heb ik de register functionaliteit toegevoegd, heb ik de benodigde HBS pagina's toegevoegd en de SCSS toegevoegd</p>
 
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/27/commits/e21cf445ea075e64089c5676817aebea7937142d">Pull request #27</a></li>
