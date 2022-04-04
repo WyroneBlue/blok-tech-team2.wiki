@@ -1,5 +1,5 @@
 ## Getting started
-* [📜Inleiding](https://github.com/WyroneBlue/blok-tech-team2/wiki/Inleiding)
+* [🚨Commits](https://github.com/WyroneBlue/blok-tech-team2/wiki/Commits)
 * [👥Collaboration guide](https://github.com/WyroneBlue/blok-tech-team2/wiki/Collaboration-Guide)
 * [⚙️MVC](https://github.com/WyroneBlue/blok-tech-team2/wiki/MVC)
 
