@@ -7,7 +7,7 @@ Wij hebben geen 'cssnano' gebruikt, maar wel 'Sass'. Wij gebruiken dus 'Sass' om
 ## Voorbeeld
 
 **Input:**
-```
+```c
 .discover {
   h1 {
     font-size: 1.4em;
@@ -19,6 +19,6 @@ Wij hebben geen 'cssnano' gebruikt, maar wel 'Sass'. Wij gebruiken dus 'Sass' om
 ```
 
 **Output:**
-```
+```c
 discover h1{font-size:1.4em;position:relative;top:1em;left:.5em;letter-spacing:.07em}
 ```
