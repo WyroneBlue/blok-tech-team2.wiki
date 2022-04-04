@@ -30,4 +30,5 @@ Ter optimalisatie van de bestandsgrootte en snelheid van het uitlezen is bij de 
 ```
 
 ## Bronnen
-[1]https://cssnano.co/docs/introduction/
+[1] https://cssnano.co/docs/introduction/
+[2] https://sass-lang.com/guide
