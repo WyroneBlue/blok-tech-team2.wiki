@@ -46,7 +46,7 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/pull/64">Pull request #64</a></li>
 <p>Toch later besloten om wel de css van de overige pagina's af te maken, zodat we goede feedback tijdens de lessen konden ontvangen en sneller de app af konden maken.</p>
-
+</ul>
 
 
 ## Jesse
@@ -54,7 +54,7 @@ Hieronder zie je alle belangrijke commits met toelichting van de persoon die gec
 <li><a href="https://github.com/WyroneBlue/blok-tech-team2/commit/88a59190fb7e888e4c2fc066af6c34fdfe3d1630">Favorites feature</a></li>
 <p>Deze commit heb im mijn feature toegevoegd aan het project</p>
 
-
+</ul>
 ## Rick
 
 
