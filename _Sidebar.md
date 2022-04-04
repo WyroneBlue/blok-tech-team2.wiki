@@ -9,6 +9,9 @@
 * [❗️Requirements](https://github.com/WyroneBlue/blok-tech-team2/wiki/Requirements)
 * [📱Interface](https://github.com/WyroneBlue/blok-tech-team2/wiki/Interface)
 
+## Deployment
+* [Deployment](https://github.com/WyroneBlue/blok-tech-team2/wiki/Deployment)
+
 ## Topics
 * [🐨Claudio - Pre & Post-processors ](https://github.com/WyroneBlue/blok-tech-team2/wiki/Pre-processors-and-Post-Processors)
 * [🦝Danique - Node mailer](https://github.com/WyroneBlue/blok-tech-team2/wiki/Send-registration-e-mails-with-Node-mailer)
