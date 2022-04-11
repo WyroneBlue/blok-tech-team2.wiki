@@ -51,5 +51,6 @@ Het veld voor reccomendation1 wordt met `.populate()` gevuld met deze data.
 ```
 
 ### Bronnen
-https://www.tutorialspoint.com/mongodb/mongodb_relationships.htm#:~:text=Relationships%20in%20MongoDB%20represent%20how,of%20storing%20addresses%20for%20users. 
+https://www.tutorialspoint.com/mongodb/mongodb_relationships.htm#:~:text=Relationships%20in%20MongoDB%20represent%20how,of%20storing%20addresses%20for%20users.
+
 https://www.mongodb.com/docs/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/
