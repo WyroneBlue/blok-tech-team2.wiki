@@ -15,6 +15,6 @@
 ## Topics
 * [🐨Claudio - Pre & Post-processors ](https://github.com/WyroneBlue/blok-tech-team2/wiki/Pre-processors-and-Post-Processors)
 * [🦝Danique - Node mailer](https://github.com/WyroneBlue/blok-tech-team2/wiki/Send-registration-e-mails-with-Node-mailer)
-* [🐒Jesse](https://github.com/WyroneBlue/blok-tech-team2/wiki/Implement-user-authentication-with-passport.js)
+* [🐒Jesse](https://github.com/WyroneBlue/blok-tech-team2/wiki/Try-to-implement-some-sort-of-'relational-database'-in-MongDB)
 * [🐧Rick](https://github.com/WyroneBlue/blok-tech-team2/wiki/Minify-assets-that-get-send-to-the-client)
 * [🦄Ymaro - Socket.io](https://github.com/WyroneBlue/blok-tech-team2/wiki/Implement-real-time-data-with-socket.io)
